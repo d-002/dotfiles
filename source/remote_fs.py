@@ -14,6 +14,7 @@ class RemoteFSModule(decman.Module):
             'nginx',
             'samba',
             'sshfs',
+            'tailscale',
             'openssh',
         }
 
@@ -29,5 +30,6 @@ class RemoteFSModule(decman.Module):
     def units(self) -> set[str]:
         return {
             'sshd.service',
+            'tailscaled.service',
         }
     """
