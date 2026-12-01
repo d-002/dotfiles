@@ -1,5 +1,5 @@
 import decman
-from decman.plugins import pacman, systemd
+from decman.plugins import aur, pacman, systemd
 
 
 class NetworkModule(decman.Module):
@@ -13,10 +13,19 @@ class NetworkModule(decman.Module):
             'bluez',
             'bluez-deprecated-tools',
             'bluez-utils',
+            'dnsmasq',
             'inetutils',
             'networkmanager',
             'nss-mdns',
         }
+
+
+    @aur.packages
+    def aur_pkgs(self) -> set[str]:
+        return {
+            'linux-wifi-hotspot',
+        }
+
 
     @systemd.units
     def units(self) -> set[str]:
