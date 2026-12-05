@@ -1,5 +1,5 @@
 import decman
-from decman.plugins import pacman, aur
+from decman.plugins import aur, pacman, systemd
 
 
 class RemoteFSModule(decman.Module):
@@ -25,11 +25,9 @@ class RemoteFSModule(decman.Module):
             'jmtpfs',
         }
 
-    """
     @systemd.units
     def units(self) -> set[str]:
         return {
-            'sshd.service',
+            #'sshd.service',
             'tailscaled.service',
         }
-    """
