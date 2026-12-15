@@ -20,8 +20,9 @@ from latex_typst import LatexTypstModule
 from libs_drivers import LibsDriversModule
 from locale_ import LocaleModule
 from network import NetworkModule
-from python import PythonModule
+from printer import PrinterModule
 from programming import ProgrammingModule
+from python import PythonModule
 from remote_fs import RemoteFSModule
 from terminal_apps import TerminalAppsModule
 from video import VideoModule
@@ -52,6 +53,7 @@ decman.modules += [
     LocaleModule(),
     NetworkModule(),
     PythonModule(),
+    PrinterModule(),
     ProgrammingModule(),
     RemoteFSModule(),
     TerminalAppsModule(),
