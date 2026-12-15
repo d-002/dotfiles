@@ -1,0 +1,9 @@
+{
+  "include": ["source"],
+  "executionEnvironments": [
+    {
+      "root": "source",
+      "extraPaths": ["source"]
+    }
+  ]
+}
