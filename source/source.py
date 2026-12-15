@@ -11,7 +11,7 @@ import system_root as _
 
 from audio import AudioModule
 from c import CModule
-
+from camera import CameraModule
 from davinci_resolve import DaVinciResolveModule
 from desktop_apps import DesktopAppsModule
 from fonts import FontsModule
@@ -41,6 +41,7 @@ decman.modules += [
     MinimumViableModule(),
     UnclassifiedModule(),
     AudioModule(),
+    CameraModule(),
     CModule(),
     DaVinciResolveModule(),
     DesktopAppsModule(),
